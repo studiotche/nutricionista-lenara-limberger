@@ -2,7 +2,7 @@
 
 Site institucional estático, responsivo e otimizado para SEO local da **Lenara Limberger** (CRN2 11135), nutricionista esportiva e clínica em Esteio/RS, com dados estruturados (Schema.org) e conversão via WhatsApp.
 
-Base: template Astro do Studio Tchê (mesma estrutura, classes e fontes Newsreader + DM Sans dos sites da Dra. Rejane Gobetti, da Patrícia de Souza e da Bárbara Bilhalva), com a paleta da identidade visual dela, numa cara mais fitness: preto `#171717` e dourado (`#82640F` nos textos, `#D4AF37` sobre o preto), as cores dos destaques do Instagram, com o rosa `#D81B60` das roupas dela só em detalhes. O token `--block` define o fundo dos blocos escuros (faixa de diferenciais, Sobre, contato e rodapé).
+Base: template Astro do Studio Tchê (mesma estrutura, classes e fontes Newsreader + DM Sans dos sites da Dra. Rejane Gobetti, da Patrícia de Souza e da Bárbara Bilhalva), com a paleta da identidade visual dela, numa cara mais fitness: preto `#171717` e dourado (`#82640F` nos textos, `#D4AF37` sobre o preto), as cores dos destaques do Instagram, com o rosa das roupas dela nos detalhes (`#C2185B` nas etiquetas das seções, setas, ícones do FAQ, hover dos botões e no logo; `#D81B60` nos marcadores; `#F48FB1` sobre o preto). O token `--block` define o fundo dos blocos escuros (faixa de diferenciais, Sobre, contato e rodapé).
 
 ## Stack
 
