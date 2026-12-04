@@ -2,7 +2,7 @@
 
 Site institucional estático, responsivo e otimizado para SEO local da **Lenara Limberger** (CRN2 11135), nutricionista esportiva e clínica em Esteio/RS, com dados estruturados (Schema.org) e conversão via WhatsApp.
 
-Base: template Astro do Studio Tchê (mesma estrutura, classes e fontes Newsreader + DM Sans dos sites da Dra. Rejane Gobetti, da Patrícia de Souza e da Bárbara Bilhalva), com a paleta da identidade visual dela: rosa pink `#E0297A` (a cor das roupas dela nas fotos e no Instagram) com berry `#6E1040` sobre fundo claro. O token `--block` define o fundo dos blocos escuros (faixa de diferenciais, Sobre, contato e rodapé).
+Base: template Astro do Studio Tchê (mesma estrutura, classes e fontes Newsreader + DM Sans dos sites da Dra. Rejane Gobetti, da Patrícia de Souza e da Bárbara Bilhalva), com a paleta da identidade visual dela, numa cara mais fitness: preto `#171717` e dourado (`#82640F` nos textos, `#D4AF37` sobre o preto), as cores dos destaques do Instagram, com o rosa `#D81B60` das roupas dela só em detalhes. O token `--block` define o fundo dos blocos escuros (faixa de diferenciais, Sobre, contato e rodapé).
 
 ## Stack
 
@@ -25,7 +25,8 @@ São sempre quatro, em `public/assets/images/` (todas tiradas do perfil dela no 
 
 | Imagem | Arquivo | Tamanho |
 | --- | --- | --- |
-| Fundo do hero (desktop e celular) | `hero-lenara-limberger.webp` · `hero-mobile-lenara-limberger.webp` | 1920×1000 · 800×850 |
+| Fundo do hero (desktop e celular) | `hero-lenara-limberger.webp` · `hero-mobile-lenara-limberger.webp` | 3400×1000 (foto de 1920×1000 com o fundo creme estendido à esquerda, para não ampliar em telas largas) · 800×850 |
+| Prévia de link (Open Graph) | `og-lenara-limberger.webp` | 1200×630 |
 | Sobre a profissional | `sobre-lenara-limberger.webp` | 460×600 (exportada em 920×1200 para telas retina) |
 | Clínica (ela no consultório) | `consultorio-lenara-limberger.webp` | 580×380 (exportada em 1160×760) |
 | Ela treinando (no lugar do atendimento) | `atendimento-lenara-limberger.webp` | 580×380 (exportada em 1160×760) |
