@@ -32,7 +32,7 @@ São sempre quatro, em `public/assets/images/` (todas tiradas do perfil dela no 
 
 ## Pendências antes da publicação definitiva
 
-- Fotos: não há foto de formatura nem da sala do consultório vazia no perfil do Google. As duas fotos acima do mapa são retratos (ela na mesa do consultório e treinando) completados nas laterais com as cores da própria foto.
+- Fotos: não há foto de formatura, então o Sobre usa o retrato de jaleco do perfil do Google. O fundo do hero e as duas fotos acima do mapa (ela na mesa do consultório e treinando na academia) foram enviados pelo estúdio.
 - Confirmar com a profissional: e-mail de contato (campo `email`, hoje vazio), se atende online e o link do Facebook.
 
 ## Desenvolvimento
