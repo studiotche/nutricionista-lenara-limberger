@@ -25,29 +25,29 @@
 }
 
 :root {
-  /* Identidade visual Lenara Limberger (Instagram @lenaralimbergernutri): dourado (#C9AA2D) com preto (#1C1915) sobre fundo claro. */
-  --ink: #1C1915;
-  --muted: #66605A;
-  --cream: #F5EFDD;
-  --paper: #FCFBF7;
-  --papper: #FCFBF7;
-  --sage: #8A6D0E;
-  --sage-dark: #7F650D;
-  --sage-tint: #F7F1DF;
-  --btn-rose: #1C1915;
-  --btn-rose-hover: #7F650D;
-  --terracotta: #C9AA2D;
-  --terracotta-deep: #7F650D;
-  --terracotta-light: #E2C766;
-  --gold: #C9AA2D;
-  --line: rgba(127, 101, 13, 0.16);
+  /* Identidade visual Lenara Limberger (Instagram @lenaralimbergernutri): rosa pink (#E0297A, a cor das roupas dela) com berry (#6E1040) sobre fundo claro. */
+  --ink: #2A1A22;
+  --muted: #6B5B63;
+  --cream: #FBE4EE;
+  --paper: #FFFBFC;
+  --papper: #FFFBFC;
+  --sage: #C2185B;
+  --sage-dark: #B3145A;
+  --sage-tint: #FCEAF2;
+  --btn-rose: #C2185B;
+  --btn-rose-hover: #9C1050;
+  --terracotta: #E0297A;
+  --terracotta-deep: #9C1050;
+  --terracotta-light: #F9B8D3;
+  --gold: #F7A8CB;
+  --line: rgba(194, 24, 91, 0.16);
   /* Fundo dos blocos escuros (faixa de diferenciais, Sobre, contato e rodapé). */
-  --block: #1C1915;
+  --block: #6E1040;
   --white: #ffffff;
   --serif: "Newsreader", Georgia, serif;
   --sans: "DM Sans", Arial, sans-serif;
   --display: var(--sans);
-  --shadow: 0 24px 70px rgba(28, 25, 21, 0.10);
+  --shadow: 0 24px 70px rgba(110, 16, 64, 0.10);
 }
 
 * {
@@ -307,7 +307,7 @@ a {
 .button:focus-visible,
 a:focus-visible,
 summary:focus-visible {
-  outline: 3px solid rgba(127, 101, 13, .45);
+  outline: 3px solid rgba(194, 24, 91, .45);
   outline-offset: 4px;
 }
 
@@ -335,7 +335,7 @@ summary:focus-visible {
   justify-content: center;
   text-align: center;
   color: var(--sage-dark);
-  border-bottom: 1px solid rgba(127, 101, 13, .4);
+  border-bottom: 1px solid rgba(194, 24, 91, .4);
   padding-block: 6px;
   font-weight: 600;
   transition: color .28s ease, border-color .28s ease, gap .3s cubic-bezier(.22, .61, .36, 1);
@@ -491,12 +491,12 @@ summary:focus-visible {
 }
 
 .about-copy h2 .highlight {
-  /* Dourado claro (#E2C766) sobre preto (#1C1915): contraste ~10.5:1 (AAA). */
+  /* Rosa claro (#F9B8D3) sobre berry (#6E1040): contraste ~7.1:1 (AAA). */
   color: var(--terracotta-light);
 }
 
 .contact-card h2 .highlight {
-  /* Creme (#F5EFDD) sobre preto (#1C1915): contraste ~15:1 (AAA). */
+  /* Rosa creme (#FBE4EE) sobre berry (#6E1040): contraste ~9.6:1 (AAA). */
   color: var(--cream);
 }
 
@@ -548,7 +548,7 @@ summary:focus-visible {
   height: 8px;
   border-radius: 50%;
   background: var(--terracotta);
-  box-shadow: 0 0 0 5px rgba(201, 170, 45, .22);
+  box-shadow: 0 0 0 5px rgba(224, 41, 122, .2);
 }
 
 .image-frame {
@@ -706,7 +706,7 @@ summary:focus-visible {
   background: var(--terracotta-deep);
   color: var(--white);
   border-radius: 50%;
-  box-shadow: 0 12px 35px rgba(28, 25, 21, .22);
+  box-shadow: 0 12px 35px rgba(110, 16, 64, .22);
 }
 
 .signature-card span {
@@ -2298,7 +2298,7 @@ body.menu-open {
 }
 /* Textos e botões claros sobre os blocos escuros (o eyebrow e o botão usavam a mesma cor do fundo) */
 .about-section .eyebrow-light {
-  /* Dourado claro sobre preto: contraste ~10.5:1 (AAA). */
+  /* Rosa claro sobre berry: contraste ~7.1:1 (AAA). */
   color: var(--terracotta-light);
 }
 
