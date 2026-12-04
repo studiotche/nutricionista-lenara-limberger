@@ -3,7 +3,7 @@
 //   endereço, telefone, horários (seg. a sex., 8h30 às 19h), acessibilidade, formas de pagamento,
 //   nota 5,0 (60 avaliações), depoimentos e as fotos da Lenara.
 // - Placa da porta do consultório (foto no perfil do Google): "Nutrição de Resultado" e CRN2 11135.
-// - Instagram @lenaralimbergernutri: identidade visual (dourado e preto) e bio ("Nutricionista
+// - Instagram @lenaralimbergernutri: identidade visual (rosa pink, a cor das roupas dela) e bio ("Nutricionista
 //   Esportiva e Clínica · 3ª Especialização Funcional Integrativa · Saúde, emagrecimento e hipertrofia
 //   de forma prática · 13 anos no mercado").
 
@@ -88,8 +88,8 @@ export const site = {
     hero: "Nutricionista Lenara Limberger, de blazer rosa, apontando para a placa com o seu nome na porta do consultório",
     about: "Nutricionista Lenara Limberger, de jaleco branco, sorrindo",
     consultorio:
-      "Porta do consultório da nutricionista Lenara Limberger, com a placa Nutrição de Resultado, no Centro de Esteio",
-    atendimento: "Nutricionista Lenara Limberger na mesa do consultório, ao lado da janela",
+      "Nutricionista Lenara Limberger na mesa do consultório, com o notebook e a janela ao fundo, no Centro de Esteio",
+    atendimento: "Nutricionista Lenara Limberger treinando na academia",
   },
   assets: {
     logo: "/assets/images/logo-nutricionista-lenara-limberger.svg",
