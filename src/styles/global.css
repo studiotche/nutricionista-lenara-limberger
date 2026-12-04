@@ -25,29 +25,30 @@
 }
 
 :root {
-  /* Identidade visual Lenara Limberger (Instagram @lenaralimbergernutri): rosa pink (#E0297A, a cor das roupas dela) com berry (#6E1040) sobre fundo claro. */
-  --ink: #2A1A22;
-  --muted: #6B5B63;
-  --cream: #FBE4EE;
-  --paper: #FFFBFC;
-  --papper: #FFFBFC;
-  --sage: #C2185B;
-  --sage-dark: #B3145A;
-  --sage-tint: #FCEAF2;
-  --btn-rose: #C2185B;
-  --btn-rose-hover: #9C1050;
-  --terracotta: #E0297A;
-  --terracotta-deep: #9C1050;
-  --terracotta-light: #F9B8D3;
-  --gold: #F7A8CB;
-  --line: rgba(194, 24, 91, 0.16);
+  /* Identidade visual Lenara Limberger (Instagram @lenaralimbergernutri): preto e dourado, as cores dos destaques do
+     perfil, para uma cara mais fitness. O rosa (#D81B60), a cor das roupas dela, aparece só em detalhes. */
+  --ink: #171717;
+  --muted: #5C5853;
+  --cream: #F4F1EA;
+  --paper: #FCFBF8;
+  --papper: #FCFBF8;
+  --sage: #9A7A1E;
+  --sage-dark: #82640F;
+  --sage-tint: #F5EEDB;
+  --btn-rose: #171717;
+  --btn-rose-hover: #82640F;
+  --terracotta: #D81B60;
+  --terracotta-deep: #82640F;
+  --terracotta-light: #E6C65C;
+  --gold: #D4AF37;
+  --line: rgba(130, 100, 15, 0.18);
   /* Fundo dos blocos escuros (faixa de diferenciais, Sobre, contato e rodapé). */
-  --block: #6E1040;
+  --block: #171717;
   --white: #ffffff;
   --serif: "Newsreader", Georgia, serif;
   --sans: "DM Sans", Arial, sans-serif;
   --display: var(--sans);
-  --shadow: 0 24px 70px rgba(110, 16, 64, 0.10);
+  --shadow: 0 24px 70px rgba(0, 0, 0, 0.10);
 }
 
 * {
@@ -307,7 +308,7 @@ a {
 .button:focus-visible,
 a:focus-visible,
 summary:focus-visible {
-  outline: 3px solid rgba(194, 24, 91, .45);
+  outline: 3px solid rgba(130, 100, 15, .5);
   outline-offset: 4px;
 }
 
@@ -335,7 +336,7 @@ summary:focus-visible {
   justify-content: center;
   text-align: center;
   color: var(--sage-dark);
-  border-bottom: 1px solid rgba(194, 24, 91, .4);
+  border-bottom: 1px solid rgba(130, 100, 15, .4);
   padding-block: 6px;
   font-weight: 600;
   transition: color .28s ease, border-color .28s ease, gap .3s cubic-bezier(.22, .61, .36, 1);
@@ -397,8 +398,9 @@ summary:focus-visible {
   width: 100%;
   height: 100%;
   object-fit: cover;
-  /* Ancorado no topo: em telas largas o corte vertical sai de baixo (mesa) e nunca da cabeça. */
-  object-position: 62% 0%;
+  /* A foto tem o fundo creme estendido à esquerda (3400×1000): a altura do hero define a escala,
+     a Lenara fica sempre inteira à direita e nada é cortado em cima ou embaixo, mesmo em telas largas. */
+  object-position: 100% 0%;
 }
 
 .hero-copy {
@@ -491,12 +493,12 @@ summary:focus-visible {
 }
 
 .about-copy h2 .highlight {
-  /* Rosa claro (#F9B8D3) sobre berry (#6E1040): contraste ~7.1:1 (AAA). */
+  /* Dourado claro (#E6C65C) sobre preto (#171717): contraste ~10.7:1 (AAA). */
   color: var(--terracotta-light);
 }
 
 .contact-card h2 .highlight {
-  /* Rosa creme (#FBE4EE) sobre berry (#6E1040): contraste ~9.6:1 (AAA). */
+  /* Creme (#F4F1EA) sobre preto (#171717): contraste ~15.9:1 (AAA). */
   color: var(--cream);
 }
 
@@ -548,7 +550,7 @@ summary:focus-visible {
   height: 8px;
   border-radius: 50%;
   background: var(--terracotta);
-  box-shadow: 0 0 0 5px rgba(224, 41, 122, .2);
+  box-shadow: 0 0 0 5px rgba(216, 27, 96, .2);
 }
 
 .image-frame {
@@ -706,7 +708,7 @@ summary:focus-visible {
   background: var(--terracotta-deep);
   color: var(--white);
   border-radius: 50%;
-  box-shadow: 0 12px 35px rgba(110, 16, 64, .22);
+  box-shadow: 0 12px 35px rgba(0, 0, 0, .25);
 }
 
 .signature-card span {
@@ -1894,7 +1896,8 @@ body.menu-open {
   }
 
   .hero-bg img {
-    object-position: 68% 0%;
+    /* No tablet o texto ocupa a largura toda: a foto vai um pouco para a direita para o rosto não ficar atrás do texto. */
+    object-position: 88% 0%;
   }
 
   .hero-copy {
@@ -2298,7 +2301,7 @@ body.menu-open {
 }
 /* Textos e botões claros sobre os blocos escuros (o eyebrow e o botão usavam a mesma cor do fundo) */
 .about-section .eyebrow-light {
-  /* Rosa claro sobre berry: contraste ~7.1:1 (AAA). */
+  /* Dourado claro sobre preto: contraste ~10.7:1 (AAA). */
   color: var(--terracotta-light);
 }
 
@@ -2312,4 +2315,17 @@ body.menu-open {
   background: var(--white);
   border-color: var(--white);
   color: var(--terracotta-deep);
+}
+
+/* Destaques dos títulos (texto grande) num dourado mais vivo: ~3,6:1 sobre o fundo claro (AA para texto grande).
+   Os textos pequenos (eyebrows, links) seguem no dourado escuro --sage-dark (~5,4:1). */
+.highlight,
+.hero h1 .highlight {
+  color: #A47E1B;
+}
+
+/* Selo "LL" do Sobre no dourado dos destaques do Instagram dela, com texto preto (~7,4:1). */
+.signature-card {
+  background: #C9A227;
+  color: var(--ink);
 }
