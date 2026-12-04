@@ -3,7 +3,7 @@
 //   endereço, telefone, horários (seg. a sex., 8h30 às 19h), acessibilidade, formas de pagamento,
 //   nota 5,0 (60 avaliações), depoimentos e as fotos da Lenara.
 // - Placa da porta do consultório (foto no perfil do Google): "Nutrição de Resultado" e CRN2 11135.
-// - Instagram @lenaralimbergernutri: identidade visual (rosa pink, a cor das roupas dela) e bio ("Nutricionista
+// - Instagram @lenaralimbergernutri: identidade visual (preto e dourado dos destaques, com rosa nos detalhes) e bio ("Nutricionista
 //   Esportiva e Clínica · 3ª Especialização Funcional Integrativa · Saúde, emagrecimento e hipertrofia
 //   de forma prática · 13 anos no mercado").
 
@@ -55,7 +55,8 @@ export const site = {
     description:
       "Nutricionista em Esteio/RS. Lenara Limberger (CRN2 11135): nutrição esportiva e clínica, emagrecimento natural e hipertrofia de forma prática, com 13 anos de experiência. Consultório no Centro de Esteio.",
     url: "https://studiotche.github.io/nutricionista-lenara-limberger/",
-    ogImage: "/assets/images/hero-lenara-limberger.webp",
+    // Imagem de compartilhamento própria: o fundo do hero é bem largo (3400×1000) e cortaria mal nas prévias de link.
+    ogImage: "/assets/images/og-lenara-limberger.webp",
   },
   hero: {
     eyebrow: "Nutrição esportiva e clínica · Centro de Esteio",
