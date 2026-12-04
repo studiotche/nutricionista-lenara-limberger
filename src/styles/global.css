@@ -26,7 +26,8 @@
 
 :root {
   /* Identidade visual Lenara Limberger (Instagram @lenaralimbergernutri): preto e dourado, as cores dos destaques do
-     perfil, para uma cara mais fitness. O rosa (#D81B60), a cor das roupas dela, aparece só em detalhes. */
+     perfil, para uma cara mais fitness, com o rosa das roupas dela nos detalhes. Dourado nos títulos, ícones e logo;
+     rosa nas etiquetas, setas, marcadores e no hover dos botões; preto na estrutura. */
   --ink: #171717;
   --muted: #5C5853;
   --cream: #F4F1EA;
@@ -36,11 +37,14 @@
   --sage-dark: #82640F;
   --sage-tint: #F5EEDB;
   --btn-rose: #171717;
-  --btn-rose-hover: #82640F;
+  --btn-rose-hover: #C2185B;
   --terracotta: #D81B60;
-  --terracotta-deep: #82640F;
+  --terracotta-deep: #C2185B;
   --terracotta-light: #E6C65C;
   --gold: #D4AF37;
+  /* Rosa dos detalhes: etiquetas das seções, setas, ícones do FAQ, hover dos botões e marcadores. */
+  --pink: #C2185B;
+  --pink-light: #F48FB1;
   --line: rgba(130, 100, 15, 0.18);
   /* Fundo dos blocos escuros (faixa de diferenciais, Sobre, contato e rodapé). */
   --block: #171717;
@@ -2301,8 +2305,8 @@ body.menu-open {
 }
 /* Textos e botões claros sobre os blocos escuros (o eyebrow e o botão usavam a mesma cor do fundo) */
 .about-section .eyebrow-light {
-  /* Dourado claro sobre preto: contraste ~10.7:1 (AAA). */
-  color: var(--terracotta-light);
+  /* Rosa claro sobre preto: contraste ~8:1 (AAA). */
+  color: var(--pink-light);
 }
 
 .contact-card .button-light {
@@ -2328,4 +2332,17 @@ body.menu-open {
 .signature-card {
   background: #C9A227;
   color: var(--ink);
+}
+
+/* Detalhes em rosa: etiquetas (eyebrows) das seções e do cartão do hero.
+   Rosa #C2185B sobre o fundo claro: ~5,7:1 (AA); rosa claro sobre o preto: ~8:1 (AAA). */
+.eyebrow,
+.eyebrow-light,
+.services-section .eyebrow-light,
+.floating-kicker {
+  color: var(--pink);
+}
+
+.contact-card .eyebrow-light {
+  color: var(--pink-light);
 }
