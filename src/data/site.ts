@@ -85,7 +85,7 @@ export const site = {
   ],
   // Textos alternativos das quatro imagens que mudam por cliente.
   alts: {
-    hero: "Nutricionista Lenara Limberger, de blazer rosa, apontando para a placa com o seu nome na porta do consultório",
+    hero: "Nutricionista Lenara Limberger, de blazer rosa e blusa branca, sorrindo e apontando para o lado",
     about: "Nutricionista Lenara Limberger, de jaleco branco, sorrindo",
     consultorio:
       "Nutricionista Lenara Limberger na mesa do consultório, com o notebook e a janela ao fundo, no Centro de Esteio",
